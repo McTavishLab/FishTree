@@ -3,7 +3,7 @@ import json
 import dendropy
 from opentree import OT
 
-fi = open("../FishTree/alfaro_fishset/main.csv").readlines()
+fi = open("../FishTree/alfaro_fishset/189taxa_main.csv").readlines()
 
 lin = fi[1:] #skip the header
 lii = [line.split(",") for line in lin] #split on commas
